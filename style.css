@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #243047;
+  margin: 0;
+}
+
+header {
+  background-color: #2563eb;
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 8px;
+}
+
+main {
+  max-width: 700px;
+  margin: 32px auto;
+  padding: 24px;
+  background-color: white;
+  border-radius: 12px;
+}sss
